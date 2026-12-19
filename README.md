@@ -2,14 +2,16 @@
 
 Técnico Legislativo na ALESP (área de áudio e automação), Técnico em Eletrônica (CRT-RS) e estudante de Redes de Computadores na Gran Faculdade.
 
-Minha base de trabalho é infraestrutura física, eletrônica, áudio profissional e projetos técnicos — não desenvolvimento de software. No dia a dia, recorro a scripts e ferramentas de IA para prototipar soluções práticas, testar ideias e automatizar rotinas, cuidando da definição do problema, dos ajustes e do funcionamento em campo.
+Atuo na prática entre eletrônica, áudio profissional, projetos técnicos, redes e desenvolvimento de soluções. Ao longo dos últimos anos, venho unindo a experiência de campo com programação, automação e desenvolvimento de aplicações voltadas para o ambiente operacional.
+
+Meu objetivo com a **Campani Audio** é construir não apenas uma plataforma de ensino técnico, mas um ecossistema completo de software e ferramentas para uma operação de áudio integrada, prática e intuitiva.
 
 ---
 
-## O que tem por aqui
+## Projetos e iniciativas
 
-- **[stage-web-controller](https://github.com/lucascampani/stage-web-controller)** — Aplicação web simples em arquivo único (HTML/CSS/JS), pensada para uso em celular durante cultos e apresentações ao vivo. Reúne controle de pads, batidas, baixo, troca de tom, fade-out e letras/cifras na mesma tela. Projeto estruturado, testado e ajustado por mim com apoio de IA na escrita do código.
-- **Campani Audio** — Projeto autoral voltado a consultoria em áudio, documentação técnica, templates no Reaper e treinamento operacional.
+- **[stage-web-controller](https://github.com/lucascampani/stage-web-controller)** — Aplicação web em arquivo único (HTML/CSS/JS), projetada para uso em celular durante cultos e apresentações ao vivo. Centraliza o controle de pads, batidas, baixo, troca de tom, fade-out e letras/cifras na mesma interface.
+- **Campani Audio** — Projeto autoral focado em consultoria, documentação técnica, plataforma de ensino e desenvolvimento de ferramentas e ambientes integrados para operação de áudio.
 
 ---
 
