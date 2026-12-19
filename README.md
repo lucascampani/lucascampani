@@ -1,8 +1,8 @@
-# Lucas Campani Teixeira
+# Lucas Campani
 
 Técnico Legislativo na ALESP (área de áudio e automação), Técnico em Eletrônica (CRT-RS) e estudante de Redes de Computadores na Gran Faculdade.
 
-Atuo na prática entre eletrônica, áudio profissional, projetos técnicos, redes e desenvolvimento de soluções. Ao longo dos últimos anos, venho unindo a experiência de campo com programação, automação e desenvolvimento de aplicações voltadas para o ambiente operacional.
+Atuo entre eletrônica, áudio profissional, projetos técnicos, redes e desenvolvimento de soluções. Ao longo dos últimos anos, venho unindo a experiência de campo com programação, automação e desenvolvimento de aplicações voltadas para o ambiente operacional.
 
 Meu objetivo com a **Campani Audio** é construir não apenas uma plataforma de ensino técnico, mas um ecossistema completo de software e ferramentas para uma operação de áudio integrada, prática e intuitiva.
 
