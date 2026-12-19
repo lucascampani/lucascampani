@@ -10,7 +10,7 @@ Meu objetivo com a **Campani Audio** é construir não apenas uma plataforma de 
 
 ## Projetos e iniciativas
 
-- **[stage-web-controller](https://github.com/lucascampani/stage-web-controller)** — Aplicação web em arquivo único (HTML/CSS/JS), projetada para uso em celular durante cultos e apresentações ao vivo. Centraliza o controle de pads, batidas, baixo, troca de tom, fade-out e letras/cifras na mesma interface.
+- **[stage-web-controller](https://github.com/lucascampani/stage-web-controller)** · **[Abrir aplicação](https://lucascampani.github.io/stage-web-controller/)** — Aplicação web em arquivo único (HTML/CSS/JS), projetada para uso em celular durante cultos e apresentações ao vivo. Centraliza o controle de pads, batidas, baixo, troca de tom, fade-out e letras/cifras na mesma interface.
 - **Campani Audio** — Projeto autoral focado em consultoria, documentação técnica, plataforma de ensino e desenvolvimento de ferramentas e ambientes integrados para operação de áudio.
 
 ---
